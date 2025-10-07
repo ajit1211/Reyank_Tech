@@ -1,0 +1,9 @@
+opencv-python
+paddleocr
+paddlepaddle
+paddlex[ocr]
+pytesseract
+Pillow
+pandas
+numpy
+PPStructureV3
